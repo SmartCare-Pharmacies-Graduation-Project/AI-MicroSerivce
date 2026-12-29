@@ -1,0 +1,92 @@
+# Alert rules for SmartCare-AI. Thresholds are starting points — tune them against your own baseline.
+groups:
+  - name: smartcare-availability
+    rules:
+      - alert: SmartCareDown
+        expr: up{job=~"smartcare-.*"} == 0
+        for: 2m
+        labels: {severity: critical}
+        annotations:
+          summary: "{{ $labels.job }} is not being scraped"
+
+      - alert: SmartCareHighErrorRate
+        expr: |
+          sum(rate(smartcare_http_requests_total{status=~"5.."}[5m]))
+            / clamp_min(sum(rate(smartcare_http_requests_total[5m])), 1e-9) > 0.05
+        for: 10m
+        labels: {severity: critical}
+        annotations:
+          summary: "More than 5% of REST requests are failing (5xx)"
+
+      - alert: SmartCareGrpcHighErrorRate
+        expr: |
+          sum(rate(smartcare_grpc_requests_total{code=~"INTERNAL|UNKNOWN|DATA_LOSS"}[5m]))
+            / clamp_min(sum(rate(smartcare_grpc_requests_total[5m])), 1e-9) > 0.05
+        for: 10m
+        labels: {severity: critical}
+        annotations:
+          summary: "More than 5% of gRPC calls are failing server-side"
+
+      - alert: SmartCareSlowRequests
+        expr: |
+          histogram_quantile(0.95, sum by (le, endpoint) (rate(smartcare_http_request_duration_seconds_bucket[10m]))) > 5
+        for: 15m
+        labels: {severity: warning}
+        annotations:
+          summary: "p95 latency above 5s on {{ $labels.endpoint }}"
+
+  - name: smartcare-ml-quality
+    rules:
+      # A rising share of rejected queries means users are asking something the intent gate
+      # doesn't recognise as medical: query mix changed, or the classifier/embedding model drifted.
+      - alert: SmartCareIntentRejectRatioHigh
+        expr: |
+          sum(increase(smartcare_intent_decisions_total{decision="rejected"}[1h]))
+            / clamp_min(sum(increase(smartcare_intent_decisions_total[1h])), 1) > 0.4
+        for: 1h
+        labels: {severity: warning}
+        annotations:
+          summary: "Over 40% of search queries rejected as non-medical in the last hour"
+
+      # Median similarity of the best hit falling = the index no longer matches what users ask for
+      # (stale vectors, embedding-model mismatch, or catalogue drift).
+      - alert: SmartCareSearchTopScoreDropped
+        expr: |
+          histogram_quantile(0.5, sum by (le) (increase(smartcare_search_top_score_bucket[6h]))) < 0.78
+        for: 2h
+        labels: {severity: warning}
+        annotations:
+          summary: "Median best-match score fell below 0.78 — check embeddings/index freshness"
+
+      - alert: SmartCareCacheHitRatioLow
+        expr: |
+          sum(rate(smartcare_cache_events_total{cache="semantic_search",event="hit"}[1h]))
+            / clamp_min(sum(rate(smartcare_cache_events_total{cache="semantic_search"}[1h])), 1e-9) < 0.02
+        for: 3h
+        labels: {severity: info}
+        annotations:
+          summary: "Search cache almost never hits — is it disabled or the TTL too short?"
+
+  - name: smartcare-sync
+    rules:
+      - alert: SmartCareSyncStale
+        expr: time() - max(smartcare_sync_last_success_timestamp_seconds) > 30 * 3600
+        for: 10m
+        labels: {severity: warning}
+        annotations:
+          summary: "No successful vector sync for 30h — search results are going stale"
+
+      - alert: SmartCareSyncSkippingProducts
+        expr: increase(smartcare_sync_items_total{outcome="skipped"}[1d]) > 0
+        labels: {severity: warning}
+        annotations:
+          summary: "Sync skipped products (watermark not advanced; they will be retried)"
+
+  - name: smartcare-security
+    rules:
+      - alert: SmartCareAuthFailureSpike
+        expr: sum(rate(smartcare_auth_failures_total[5m])) > 1
+        for: 10m
+        labels: {severity: warning}
+        annotations:
+          summary: "Sustained rejected API keys (>1/s) — misconfigured client or probing"

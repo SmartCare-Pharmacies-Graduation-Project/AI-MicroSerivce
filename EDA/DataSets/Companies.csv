@@ -1,0 +1,760 @@
+CompanyName,CompanyId,LogoUrl,IsDeleted,ProductsCount
+Roche Products India Pvt Ltd,99973bc4-2556-42da-97fc-844d14c344ed,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Glaxo SmithKline Pharmaceuticals Ltd,0186e0e4-15b3-4bf1-b42a-14c4c61cdcc7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alembic Pharmaceuticals Ltd,aa5dc1c9-4f03-49a8-a53d-48ca07c7e169,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Glenmark Pharmaceuticals Ltd,60ed827a-ee15-4ed8-a40b-c7f99a0d8e3d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cadila Pharmaceuticals Ltd,bf73abff-3f40-49d8-8087-85412c71292c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sanofi India Ltd,48425e55-b4b8-4ee2-95ee-fb9ec7286ee0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eisai Pharmaceuticals India Pvt Ltd,a48121bb-13c7-4628-9594-57cc0b38c5a4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Abbott,9c05910c-43a8-4539-b59e-abe98128386d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dr Reddy's Laboratories Ltd,f1a761e7-7fbf-485a-bc7b-3647bc7f0fb4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cipla Ltd,8c552989-8d13-445d-a1db-d8e4bed31d5f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+USV Ltd,7cf898b5-09f5-44eb-bafa-72b840e3aead,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Torrent Pharmaceuticals Ltd,54ec0bf9-f3d0-4004-8746-561f791e26e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sun Pharmaceutical Industries Ltd,b21a51c5-fc02-4bb5-8898-a12e4c40e9fc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alkem Laboratories Ltd,3a189665-202d-4009-b1c3-3f931fa37b3d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+RPG Life Sciences Ltd,53d35d32-9410-4613-a1d0-34f7c637139b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Intas Pharmaceuticals Ltd,fc48a45d-b747-4547-a700-6b7d32694c57,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aristo Pharmaceuticals Pvt Ltd,521a6f05-2078-47e9-af6d-4b7812b92b3e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mankind Pharma Ltd,06f5d9b6-5c38-45fd-aa87-badd2080899c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lupin Ltd,2b9c460c-8cdc-4a6b-9c58-6cd4689b12fa,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Samarth Life Sciences Pvt Ltd,543fce9b-66a2-4b53-9def-3d2e4a95fae9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Systopic Laboratories Pvt Ltd,8a073b15-a09f-4048-8c5a-be4c1a578f63,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Galderma India Pvt Ltd,c7acda06-bada-49e8-bf87-fce280773e13,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zydus Cadila,fc23f94a-feec-4ce4-ae14-cdce607a2c81,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Micro Labs Ltd,b6cbf2d4-6bae-42b7-a8c4-d7cd675d2226,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lekar Pharma Ltd,e495413a-53a5-4c34-a979-4242873707d3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ajanta Pharma Ltd,2f88a7a7-b245-4506-bf63-7cf34310a466,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Apex Laboratories Pvt Ltd,892bda5d-261f-4e14-8834-7f4386cf4ba7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medley Pharmaceuticals,248236be-7107-4f15-aa73-ab8324166eb6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+J B Chemicals and Pharmaceuticals Ltd,f45ce1eb-8f42-4b88-b65c-c2bb3e44b21a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Macleods Pharmaceuticals Pvt Ltd,3225ef78-aabe-40cb-89d2-872835bd1650,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+A. Menarini India Pvt Ltd,532be739-f214-4f86-850f-d05bec3e429a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Stadmed Pvt Ltd,62e52786-e097-4364-ba0e-19696cfafd6d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Veritaz Healthcare Ltd,d5841fa5-e2cf-4c43-bfea-50deec5ef67b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bayer Pharmaceuticals Pvt Ltd,ca9aee72-80a2-416f-8bbb-a91d4b59d5c2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Group Pharmaceuticals Ltd,d6af108b-1835-477c-a3d7-2f11b30bfd75,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tablets India Limited,d8cda0b7-c67d-490b-b1d9-840545320a21,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Emcure Pharmaceuticals Ltd,3e75fe30-7459-4970-9a8f-5fc26c85a093,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ipca Laboratories Ltd,c7f06e04-f424-435b-aca2-4e9a69c11eae,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Leeford Healthcare Ltd,cc32acb4-5040-4d03-8895-15720a12fa72,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indoco Remedies Ltd,a4bf44f2-e976-4792-8d3f-a2eb7a7b3207,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eris Lifesciences Ltd,26cfe46f-b058-448d-bdc1-387dcc297996,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Akumentis Healthcare Ltd,81f12325-4dfe-4bb3-9f93-8b1b732d6855,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hetero Drugs Ltd,f212ff0b-3fc8-485f-889c-3a4fa451710b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Novo Nordisk India Pvt Ltd,8b32b7a9-b1c3-4aa1-9471-fde67b2751c9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zuventus Healthcare Ltd,65589235-1dc6-481c-be57-08fb3bdee055,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Serdia Pharmaceuticals India Pvt Ltd,6c05e63c-800a-4ede-ab89-a0bdb671c6be,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Natco Pharma Ltd,a7711467-26fc-4a20-a9ce-5a7a01a0d0db,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Health N U Therapeutics Pvt Ltd,c0ca3b86-3137-43c7-bf2c-a1bd5ee58ffb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medsol India Overseas Pvt Ltd,e299c314-f3b3-4aca-8114-8717ae986802,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sunways India Pvt Ltd,38b94f61-d627-452b-9361-3504ed098cdd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tas Med India Pvt Ltd,0a34ebfb-9cc0-4283-beb1-83dee1aa4a44,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Curatio Healthcare India Pvt Ltd,59cc22bb-790e-491e-a3b9-ebc85fd04bec,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+His Eyeness Ophthalmics Pvt Ltd,c9da7d0f-2a2e-4ac9-861e-1b58901e6f7f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+KC Laboratories,f7bc0715-37c1-4df3-bdbb-4fbb49f37644,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Allergan India Pvt Ltd,30c3ef6d-7d0b-43b4-b09b-bcdf514b8942,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wockhardt Ltd,8d0f376d-2190-46a3-838e-3bc1fc75d4ff,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmatak Opthalmics Pvt Ltd,4ca105ae-abfa-4f0c-8815-da562233f95d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Panacea Biotec Ltd,fbf9efce-77fa-4bae-9fbe-cb990baf3193,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Franco-Indian Pharmaceuticals Pvt Ltd,373a6e83-d5f0-44d7-a712-b7cd3c3bb8c2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Oaknet Healthcare Pvt Ltd,a26c5089-d7c9-45c6-8b53-e13546750aa9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Icon Life Sciences,b48c91f6-4ef2-4987-928d-ca021a35c1ef,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Obsurge Biotech Ltd,7d19be94-ff4b-48d4-b797-b67803f8254f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Corona Remedies Pvt Ltd,3e7152b3-e91d-4f42-9973-978adf8eaae4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wallace Pharmaceuticals Pvt Ltd,292159e5-cd01-4635-82d2-f3761c3a3802,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unison Pharmaceuticals Pvt Ltd,b237fb7c-de6d-4acb-96fe-7c07e63a1703,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Novartis India Ltd,497c8c7d-7223-45c2-9b38-0b98680a0a61,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pfizer Ltd,d4b6c475-f613-4dc3-8dd6-ddecb1d15df4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biochem Pharmaceutical Industries,81914687-c4ce-476b-a0ee-2134f65bc0ea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Blue Cross Laboratories Ltd,f3510075-71e4-453b-a133-77ef25a04f4c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alteus Biogenics Pvt Ltd,9f2ee9a3-3188-46f5-9bfc-c88d3f5c2555,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mohrish Pharmaceuticals,cdaf475c-942f-4cca-b518-261f9bbf8273,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+La Renon Healthcare Pvt Ltd,d3f98a65-350b-4765-b76f-6bdaf82a39fd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Albert David Ltd,c0f936ab-4bba-4de2-a7af-ab26995c3fcd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+FDC Ltd,0c8eb925-1b37-4c93-9467-3ba804b239f4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ind Swift Laboratories Ltd,ba81af14-8ff7-435e-9637-8946e04de3a9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Steadfast Medishield Pvt Ltd,7c61220a-3957-4844-891e-a571fff75237,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Acme Generics LLP,0b5fb28e-183d-4f9b-8dfa-375030ed01df,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shreya Life Sciences Pvt Ltd,26befc27-345c-4afe-9a64-89cbc1a4130a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sparsh Remedies Pvt Ltd,5bfadf4f-7e66-4b8c-8164-15a7a05b658b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Plasoron biotech,5b7ce759-2767-4e24-b54c-05133729d17e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alniche Life Sciences Pvt Ltd,7ebaf1f4-dfd3-4cb4-8a51-59c57abae5df,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+NuLife Pharmaceuticals,122f8b2d-3ed8-41f1-9de1-6b36838ddbe7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Med Manor Organics Pvt Ltd,f2bd3b45-8ef4-42f4-93c6-579c1534a566,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Centaur Pharmaceuticals Pvt Ltd,a4e95494-b568-496b-974e-49ee033ad771,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hegde and Hegde Pharmaceutical LLP,51d90576-2e80-4e51-9ee9-8a675d86187c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Quepreon Biologicals Pvt Ltd,92ebf35b-e509-4c7f-9389-6988b2e806c7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Renauxe Pharma India Pvt Ltd,d529c8cb-248d-439b-88e0-c3a141fa3914,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Salud Care India Pvt Ltd,250a0687-0d8a-41a5-8d98-b936d2e9a55e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indian Immunologicals Ltd,d3eeb273-9e03-4dfd-937f-5dfc351c2fe3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+AN Pharmaceuticals Pvt Ltd,a6699844-7f02-4890-834d-740e5abbbdbf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pure and Cure Healthcare Private Limited,293b3199-6f15-4ce2-9d3d-4ae648ab69a4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jawa Pharmaceuticals  Pvt Ltd,c3a8773c-724b-4e58-9c36-a4de2caed567,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fusion Healthcare Pvt Ltd,e06529a4-8aca-491d-9726-f3116fb7af4a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zydus Healthcare Limited,0d87f05e-4323-4f4f-82ee-8fc08c3885e7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Anglo-French Drugs & Industries Ltd,6d893303-2415-4fef-a24e-35023d447fed,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kare Health Specialities Pvt Ltd,7f47456e-d5ab-4d0e-af35-d3d070c008a0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Blisson Mediplus Pvt Ltd,f32b887c-1a37-4614-b83d-48753c3d4d62,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Inga Laboratories Pvt Ltd,06a219ac-7be6-4811-97fc-550774a6a92e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Khandelwal Laboratories Pvt Ltd,0c15a3bd-c511-4729-a17b-67dac80cec73,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ordain Health Care Global Pvt Ltd,b541b705-0562-49a9-bee7-0963a7d16736,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Knoll Pharmaceuticals Ltd,46fea8d2-8d22-4bda-b3ec-3281f680e3fc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ferring Pharmaceuticals,704f147d-8018-485d-86ca-12392e7d1b6e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aareen Healthcare Pvt Ltd,118fb9b6-0e6c-4c91-a22f-b6c2c86322a4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Amwill Healthcare,ea3130b4-cb37-4a32-af8f-6f9814b466c9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Talent India ,10e8a832-d3b1-4f4e-ac60-d3904cf364c2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vyonics Health Care Pvt Ltd,6ae05d2e-21d9-4b14-bf12-84b518fbce21,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Avis Lifecare Pvt Ltd,63ff94ac-6910-40e5-8bab-39011d257f0d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aureate Healthcare Pvt Ltd,00e620d0-c277-4812-9372-7e1084dcd3b1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Raymed Pharmaceuticals Ltd,0779322a-d7e4-4ce9-a1ef-ca04f7845da0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Modi Mundi Pharma Pvt Ltd,c1fc1d1f-0df1-4f05-88b8-8230672b73c8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indiabulls pharmaceutical ltd,e33196c4-689f-4cba-8aa3-2e08e089bb4e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MSN Laboratories,a174b45a-92bb-4c69-85c3-7bda5235fb10,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bion Therapeutics India Pvt Ltd,2b34f61b-c8fe-4327-b661-4eb9b23e93e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Austro Labs,8a21f6aa-4ce3-447d-bd0e-f4b0d515c796,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Canixa Life Sciences Pvt,1ade6e98-8d63-4f98-a440-4337d83858f5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Arinna Lifescience Pvt Ltd,5941605e-c34e-41ba-819d-dce7e121f5d4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lincoln Pharmaceuticals Ltd,899285fa-92bf-44f0-92ff-6373eb9ac250,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Entod Pharmaceuticals Ltd,4c370037-e8b3-4dc0-915f-c6679d58c150,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Profic Organic Ltd,9acaeba4-3b87-4389-9bd5-61bae0628aac,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ethinext Pharma,0d888d66-c79c-4d5a-97af-7dd6318b3a3c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biokindle Lifesciences Pvt Ltd,b5f8d94a-53cc-408e-a64c-f313b56003cd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dr. Johns Laboratories Pvt Ltd,97b3e1ce-0121-49e6-a689-5ff54d5edf68,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unimac Pharmaceuticals Pvt Ltd,46426985-26aa-4560-bb46-0187f0e1c82c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Serum Institute Of India Ltd,9049565d-289c-4f32-bd59-77f39f0550b3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+ZDL(Zodiacal) Pharmaceutics Pvt.Ltd,ec813428-035f-4445-a269-a1addbe57839,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biocon,446d9aec-c5fb-4f31-9b05-c9470d4d4968,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kivi Labs Ltd,5aef8065-ee3b-4f6c-8b01-014d6a0ef5be,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Brinton Pharmaceuticals Pvt Ltd,9caedf50-f0d0-44e4-b7f1-96cd4337fdb8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+United Biotech Pvt Ltd,3d6a6e09-4738-442d-afcb-8525f2bfff55,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermo Care Laboratories,b7bcce77-3271-4847-85df-3e9b2c1fa044,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Koye Pharmaceuticals Pvt ltd,ebcb7b25-48fb-486f-a690-6a7fcec060e5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Adonis Laboratories Pvt Ltd,7e2c3876-dd41-4c8f-a83e-ce3356e3dd55,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ethicare Pharma,95680449-83dc-44e4-91fe-eea2db0c3735,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+S H Pharmaceuticals Ltd,1c345eef-ee55-4067-aa82-fa81d1708402,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bal Pharma Ltd,e38b0038-f68e-4b18-82f7-2927d071076b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+East West Pharma,3fa15865-c632-4b78-93c5-577ef8ce3c51,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Azkka Pharmaceuticals Pvt Ltd,387f3e25-5a73-48d5-9fc8-465ab8d8e9d5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Geno Pharmaceuticals Ltd,6c93a326-607d-4d81-abd1-ee599120facd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eskon Pharma,9b557dba-2670-47da-a13c-6b1bbab9d5e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rockmed Pharma Pvt. Ltd.,7e0f8dd8-a601-4bbd-98dd-8b0a85706435,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+AstraZeneca,5f06ebc4-5bce-47f6-92e4-36a6f5e237c5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Algen Healthcare Limited,662d9b40-73ce-423a-92a2-db84c683e66b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Iceberg Healthcare Pvt Ltd,5a1980c6-81af-4e29-81fe-24901b57fa4a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MMC Healthcare Ltd,1e4146ac-5e4c-4d46-939b-e12bdac3fca6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Celon Laboratories Ltd,7086b027-65cd-48ca-b71e-415b372da251,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Velite Pharmaceuticals,c85c7f2f-74ed-4ed1-a102-eafd5f89d05b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Viilbery Healthcare Pvt Ltd,1c8e2def-56e4-4e25-8db3-29908353d7db,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+German Remedies,d00eff70-4365-4a3b-8968-ce05dce7218c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Novelty Healthshine Pvt Ltd,cac4eeff-72b7-4d9c-9b35-b2bb38530b00,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Caplet India Pvt Ltd,0cf2b3ba-f2ad-418a-8531-12c7e6dc484d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vivid Biotek Pvt Ltd,6245f426-51c5-41e1-95ee-0bea6c41b3ce,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sol Derma Pharmaceuiticals Pvt Ltd,1560b2e3-cd9a-4c7f-bb8e-9dacbf872baa,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alna Biotech Pvt Ltd,1a3d68e9-47a7-4322-9d9e-f5b8eebc99d6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indchemie Health Specialities Pvt Ltd,7509fd46-e391-4fa8-881b-0a82a850f8c0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Druto Laboratories,491c2f39-01f9-4592-a132-3f33fe0467b3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Linux Laboratories,837d76e6-0f7b-465d-aaec-e2912a0cf2e1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Prism Life Sciences Ltd,c240d089-2293-409b-8c91-9bb269d2ec6c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mylan Pharmaceuticals Pvt Ltd - A Viatris Company,879c734a-39d5-40da-814d-a2f7d47e869c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Integrace Pvt Ltd,fbc9de26-f8c5-4a72-b670-fd0edae9b357,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Concord Drugs Ltd,10df8e01-ea89-499f-9694-c18aa714e4ee,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Appasamy Ocular Device Pvt Ltd,114197ab-6a43-49c4-ae0f-1369cee16bcd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aeobury Healthcare Pvt Ltd,636f13b9-330b-4fdd-9dcd-388ffe945146,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Blaze Remedies,4db54696-89b6-4ab2-99f8-50af64d93c3d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Palsons Derma,c8e92ad9-fac7-4dfe-a3c0-9d8888dd0bea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MDC Pharmaceuticals  Pvt Ltd,364345ac-d4a2-45f3-8173-8834991c4115,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Athens Labs Ltd,333019f1-3d83-40ee-8b8d-076d9cc03977,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Celera Healthcare Pvt. Ltd.,9ded5ebc-58a8-4768-a39c-3d3ed3bf927e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Adley Formulations,821144f7-01d2-4c52-a22c-0919a2c2d4f7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vestal Healthcare,7ecb797e-87d4-42f6-88f3-8741321a6b0b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rapross Pharmaceuticals Pvt Ltd,d45a2e59-72c1-4fdc-be3c-2e8c88042d96,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Akesiss Pharma Pvt Ltd,bbd82f5c-c02c-437e-b819-245bb642ffa4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Acmedix Pharma LLP,a084cb6b-65d3-4eb2-9110-86073d870c8a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Altavista Life Sciences Pvt Ltd,bc2dab7e-f8b9-40a2-8ab5-4f588a8e2ce5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pulse Pharmaceuticals,bc1d5e74-5949-44ad-b688-fb9592ad2270,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Surecare Pharma Pvt Ltd,b6c1ccf9-5bd4-4b8c-98ad-d074326f8165,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nithyasha Healthcare Pvt Ltd,10586040-d277-4b3d-8793-4c53e13890c6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aprica Pharmaceuticals Pvt Ltd,28ef3dbe-4a21-4ea3-b1ef-a99aec8c5459,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nidus Pharma Pvt Ltd,80786d01-1447-4a40-a71d-4d24598ae19a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sigman Wellness,c2f04f91-19b1-4a04-a4f3-5e359109d433,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Percos India Pvt  Ltd,4f995dbe-2cd7-4e6d-9064-9ef228cf017b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Agn Healthcare,561ae012-efb9-4db0-96fc-aa2c19f6ad67,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Anthus Pharmaceuticals Pvt Ltd,27e1ae32-f63e-4ebe-84aa-6a747c48d1f4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Radicool Pharmaceutical Pvt Ltd,9281f8d4-d3dc-40c7-99e7-3d94f94c7b09,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bio Vitamins,36e746ce-0a30-4fa8-a914-0417f463d8f1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Themis Medicare Ltd,c24d61be-7505-43a1-a7d0-bfc14a4159e7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sanzyme Ltd,373015ab-2d3e-40ef-987f-944414dd1554,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+AGIO Pharmaceuticals Ltd,74ddcb3f-2424-48c3-9019-ce1cc41db7e4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Galaxy Biotech,607e9061-9788-4aa2-817c-69c694ac580e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bioceutics Inc,3e235ba7-fcc2-409c-8423-f8ca8435608a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermcure's Pharma,f154b22a-ab48-4bba-8836-50ac29703d03,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mcastro Pharma,ffec9a84-8936-49e1-8a30-a329b04974e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Asarva Lifescience Pvt Ltd,e67cc1bb-755d-43b5-9bf9-ca4923632919,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Woakes Pharma,cc31bb37-937d-4152-820b-3a097fc8da87,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Amideep Pharmaceuticals,7e586fca-38f6-46c1-8660-70721491a435,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Will Impex,b0dd6bd4-dece-43be-9978-9c77b7c6ec70,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cadomed Pharmaceuticals Pvt Ltd,9eec3f51-2ea8-4218-874b-97df29104ca9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Asvins Lifecare,fc4b53ac-f97b-4517-8447-dc9f6151150b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dukes Lab,e6b5f0cc-9dea-4f55-8020-883074db35a8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+ADZO Lifesciences Pvt Ltd,c0aaba7e-b9d3-4107-a382-240b2b25669e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Prosaic Pharmaceuticals Pvt Ltd,d957bd10-c207-4e20-bd5d-9658de3044f4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Albia Biocare,2c4796f0-bbbb-4b5a-8600-5ded9e461571,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Radix Pharmaceuticals,0c372787-e58b-456a-84f3-7bffd2fa22a6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Avilius Neutracare,26a6dde5-a344-4d5d-89b4-d3072912ff0e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Avirav Sciences Pvt Ltd,b15c6e7e-9df5-499e-bb3b-efc51d018165,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+JNTL Consumer Health (India) Pvt. Ltd.,aa965774-66e9-43fe-b209-2a22f29dea72,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Win-Medicare Pvt Ltd,4eae9f0f-299c-4f5c-82b9-1e084e5d4ce5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Johnson & Johnson Ltd,aa392f2a-d6e1-44ff-b9dd-a607802ad7c0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bharat Serums & Vaccines Ltd,92ce2ebb-4d5b-496c-87cb-ee45e264f85e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Meyer Organics Pvt Ltd,d86753d5-d7e4-416a-8499-2da996a686fc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Salve Pharmaceuticals Pvt Ltd,051b1e92-3298-431c-abdb-f2ccbb9d22b2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cipla Health Ltd,d467ff89-721d-4be7-9690-255526efb976,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ingram Biosciences Pvt Ltd,3d9df2f3-dbb2-4927-a29e-457dddb7213c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Grandcure Healthcare Pvt Ltd,45d6c749-2e40-4912-b515-b211fa2cb7d9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biological E Ltd,87243843-e332-4f85-b680-6f0843231927,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eucare Pharmaceuticals Pvt Ltd,d263b4cd-e8bb-4bdd-a384-586825cadd94,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmtak Ophtalmics India Pvt Ltd,3153953d-eb14-4479-9697-61a73b20cf55,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unimarck Pharma India Ltd,2dc88c97-11a3-42c3-b3b3-b040a1cc498e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Glowderma Labs Pvt Ltd,c99a5191-1ef9-405b-8ff8-9466a7350dd5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+CNX Healthcare Pvt Ltd,38d51b6e-173e-4760-9a50-68d4768a0e6e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ronyd Healthcare Pvt Ltd,d0c1929d-d25f-46fb-bae4-27b77f0710ff,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Optho Life Sciences Pvt Ltd,2508785c-2069-4a41-b7d1-0dcf67cc7ae6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Uvb Healthcare Pvt Ltd,37ecd6e1-326f-471a-834b-095962ceb9d0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Organic Laboratories,812a014c-f67b-486f-8e3b-9db0bf73ae9b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Adonis Phytoceuticals Pvt Ltd,3a3cae8f-8e48-4233-bc58-4f950f25204f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elder Pharmaceuticals Ltd,6db81ddb-d338-4623-837d-8ed7aa183a02,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Primus Remedies Pvt Ltd,82d9e6b3-d4a9-4774-b10a-0ee9e7684d66,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bellissa Pharmaceuticals,7715b819-4346-4bd3-ba8a-e9d6e43e1dd3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Skinska Pharmaceutica Pvt Ltd,0d857ffe-1ef7-42e1-aeca-30840ed02c09,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermajoint India,0b53f2e2-2364-4efc-9544-7f8337439d40,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Formahealth,dd32bd33-e410-4414-8319-48b6ceab0fb9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+AS Lifesciences,37d60afc-ad02-4dec-a930-8f2d5586810f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Focaz Medipharma,e4d35a0a-d8ea-4937-acc2-8d070fc75bc2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+GlaxoSmithKline Consumer Healthcare,3284a54d-5987-4191-bfa5-6a68fb0e444d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aglowmed Limited,38aeff3e-a902-47c9-ab02-527f7a12584f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmed Ltd,7875e596-50b0-420c-b3a4-3d6a896b189a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Maneesh Pharmaceuticals Ltd,8dc39cc9-f476-4eb6-88ad-4ba7799ad74a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Syntho Pharmaceuticals Pvt Ltd,09770704-8cb0-43d2-81e9-198b63bcf3d2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jagsonpal Pharmaceuticals Ltd,2e60942c-73ba-479c-9379-8dd65841fc0b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Neon Laboratories Ltd,00b6da00-ca99-44bd-bfc3-0bdef6977d95,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Janssen Pharmaceuticals,13e7edfd-8d67-4034-bcb1-5e0685e0f0dc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+West-Coast Pharmaceutical Works Ltd,13365e31-c572-47a6-83ca-5464d2afb396,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zivira Labs Pvt Ltd,45111135-b6c4-469a-b2e4-4e19b75bbf2e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Stedman Pharmaceuticals Pvt Ltd,551c755e-2773-4cbd-93a0-19683b5a7c9b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+DWD Pharmaceuticals Ltd,877ed4d9-2641-45f0-84bf-f7374246ea76,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wings Biotech Ltd,5c60d738-b5ee-4a45-906e-8e6e50d2703d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fulford India Ltd,8138bd01-e7ea-4218-8905-aac80f23419a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+SAF Fermion Ltd,afbfd279-3a0d-43ac-9860-b68cf1d152fe,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Morepen Laboratories Ltd,d90def99-034e-49b8-8b5f-4ffc06fe1a84,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Deys Medical,a36f2a27-d3f8-4c09-a0e1-d52f8de25f1f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Denis Chem Lab Ltd,058d1815-1566-424e-b480-3ada4bda771a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Troikaa Pharmaceuticals Ltd,2a30bd7f-ac14-45cb-9534-161b76ab5442,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dabur India Ltd,38cbbd07-570b-4656-a64b-f7994e2a5588,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Intermed Pharma Pvt Ltd,70bc95e9-7851-4638-83ed-fbc85efcbdb4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Astech Pharma Pvt Ltd,5d57cab0-df18-4644-a9df-7c61265e2109,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zenvita Healthcare Pvt Ltd,7a47cabc-f48d-461e-bd56-08d3b017d1bd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+East India Pharmaceutical Works Ltd,5e63f98f-55d7-4d0d-b6f0-7145e7011ca1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Omenta Pharma Pvt Ltd,7b7c97ed-7eb5-47ed-8599-536f872b34ac,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Delvin Formulations Pvt Ltd,933d61dd-61bc-4812-a324-a5bfa5f292e6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jupiter Biolabs Pvt Ltd,65c038d4-0924-4feb-9148-d018d59d8f52,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sanstuti Pharmaceuticals Pvt Ltd,66efe340-a973-432f-ac0f-7c2df3a0b923,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tidal Healthcare Pvt Ltd,24606d5c-efb6-4f07-bdc3-c553aa2d4cc5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Walter Bushnell,1d1ac375-3869-4a2c-bf88-50904f63ed60,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Misae Lifesciences Pvt Ltd,360c3b7d-18ce-4303-b3c6-cafe72d708d9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Quince Lifesciences Pvt Ltd,31dd1fd5-0678-46db-a22f-23ce53df8a38,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+SKN Organics,9660db73-d780-4c52-8da6-2dedb67a35a6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dios Lifesciences Pvt Ltd,cb72086a-9b2e-4074-8a03-403ba32dee4d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Curador Healthcare Pvt Ltd,2e98f398-67db-4851-9a71-a37a562806cf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Three Dots Lifescience,49ada529-bc75-4358-a1f6-6ece994d8aa3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Solvate Laboratries Pvt Ltd,18539ead-d15f-4bc3-856c-43db259cb2aa,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Psychotropics India Ltd,3e9bda59-1691-45d5-8420-8aa3ebb20e48,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zee Laboratories,dacddf9e-a4d0-48a9-8971-2143df801945,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Concept Pharmaceuticals Ltd,6cff6610-8fb9-4faa-9c6b-5b3c42db7ddf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Delcure Life Sciences,1f5eaa31-320a-4f2a-b410-2134243be48c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Senses Pharmaceuticals Ltd,6bb0bae6-2eb4-4f33-bcd4-32191bd5ac6e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Disecure Pharma,94c545a7-d675-4a23-b83e-830c5b9b91fd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dew Drops Lab,c13576bb-c239-4c81-985a-0470280797b8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Juggat Pharma,33af349e-b6da-4976-a5d2-293e540ddf85,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Beulah Biomedics Ltd,ec5fa0ca-2358-459d-a8f4-eb6f6cf4e0a9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Surelife Remedies Pvt Ltd,6c5ae712-3960-4851-b323-bc7e24691874,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Micro 2 Mega Healthcare Pvt Ltd,1f8e3db5-b972-434d-8329-53b437e8f995,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kaizen Pharmaceuticals Pvt Ltd,e03a3369-42da-4245-9b91-44d0f2e705ea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Santiago Lifesciences Pvt Ltd,5c5a053b-3254-4c6d-badd-2fa393417eb1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hnf Care Pvt Ltd,d5d55eb0-da92-4637-9034-8305102498a3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Flagship Biotech International,ad82cc40-0c2b-4dda-8e48-29fac71b5890,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dolvis Bio Pharma Pvt Ltd,bd40654e-98cd-4d0d-b044-57b74086153f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bioas Medico Pvt Ltd,32e9627b-9d75-41ed-9048-a37ad85a2251,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Brainwave Healthcare Pvt Ltd,62287be4-5f54-4a0d-8791-c8bfbaf735c9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vaxova Drugs Pvt Ltd,0abada81-025b-4cd3-affd-a753d29c2b77,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lynderma Pharmaceuticals,0a1eefd4-765f-438c-9bd1-65c598e80fa0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gland Pharma Limited,29c93776-678f-48de-b7ff-67ed75b0b4f1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+BDR Pharmaceuticals Internationals Pvt,51e9ba67-cca2-43d8-94ec-8eaaf6e5371b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vinder Pharma,344bc9b8-898a-455c-bb07-cd6c112b3356,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shilpa Medicare Ltd,f6fe96ef-d838-4e66-9487-2095ced96a82,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Maverick Pharma Pvt Ltd,10669804-5e1e-45fb-94ee-a6d0169bdc06,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Merck Ltd,ae8eb256-7811-4f56-ba94-1e58fad1d0e3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+TTK Healthcare Ltd,4e594856-44ef-4237-9a5f-c989fb497c01,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+LG Lifesciences,3412451f-f9d3-4a6f-ac13-42dc0fe172a6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Yash Pharma Laboratories Pvt Ltd,ad5f9442-5f90-40fe-84e6-55a659f08cee,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Venus Remedies Ltd,8ec03656-ef19-4fb7-9a00-f6fe879e6ffb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Leben Life Sciences Pvt Ltd,d8820e9b-89cb-40fc-ad97-f59238540bfb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MSN Laboratories Ltd,53a40b93-2ada-4b0b-a413-a90e22fc72f4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fourrts India Laboratories Pvt Ltd,2ff732f8-1748-4fe3-8215-101de064caee,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+KLM Laboratories Pvt Ltd,e758d8fe-d086-46a7-9214-5f3b41efca12,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Innovcare Lifesciences Pvt Ltd,8046c2ff-9f79-463a-9d2b-84bae35cad7a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmanova India Drugs Pvt Ltd,ff11c331-e74f-4544-9584-b60316280182,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jenburkt Pharmaceuticals Ltd,fb55fa96-7546-432a-b746-78f1f5f3ae78,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bayer Zydus Pharma Pvt Ltd,e1948092-67f6-4744-b695-75c77d3e44e8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elbrit Life Sciences,ec5fef39-0679-4b0a-9f5b-21debfe8093d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Praise Pharma,4118e755-5f87-48cc-8a68-750f6275d540,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Foregen Healthcare Ltd,5bb79ed9-4c0a-4b79-b01f-c680f0be34c2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kepler Health Care,37f15d05-8d06-4b4c-859a-feb5213282ad,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ergos Life Sciences,34a01ebf-0ae0-47a3-bd7f-4a1be7602274,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+D D Pharmaceuticals,d621ccbc-6033-4d9e-84e8-848d41672261,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bennet Pharmaceuticals Limited,02d7ebc5-592a-4882-bb0a-0a06c7cfee67,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tidal Laboratories Pvt Ltd,a7e1cdd7-0520-4cb2-bbe4-9f3b91d04ef9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Overseas Healthcare Pvt Ltd,fdfa5c5e-c882-4181-9e16-19a6a8af8416,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Megha Healthcare Pvt Ltd,5d9f453d-f4d0-4946-8332-90a61d2beaf3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kinedex Healthcare Pvt Ltd,e51e9b36-8378-47ba-9721-d30af1cb0098,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aarti Life Science,8fb9bc4d-5001-4203-9d02-53f59a71249a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ozone Pharmaceuticals Ltd,c252e3c8-a2a4-4ab6-a761-1d4d3116e4dd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cnscure India Pvt Ltd,82449720-c53a-43f0-b49f-2ed826da1158,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Adroit Biomed Ltd,83b54109-1421-4a46-8877-c32dfe46a804,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Anthem Biopharma,5cb06b4d-d6eb-4c6d-a39e-6beb6f7b0340,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Septalyst Lifesciences Pvt.Ltd.,3b9fb182-3aaf-4034-9af8-64c84f3228ea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ultra Biotech Formulations,54e3adfd-18b7-4aa9-b710-4dc7035c04cf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Blisson Medica Private Limited,5a91889d-2a20-42ec-911a-7af35ccfe7c4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ultimate Healthcare,c19f9644-2213-4bc1-bfeb-02b507218733,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+La Pristine Bioceuticals Pvt Ltd,4ec99ec3-88f9-4d57-9f35-597fb23d9bda,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jubilant Life Sciences,ff11ee75-33c7-42db-8ee9-f05aeeefbf8d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+HBC Lifesciences Pvt Ltd,01a51ee1-7c57-45bc-9ced-3adb6060ce95,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ar-Ex Laboratories Pvt Ltd,4179085d-e187-4e80-ae1b-fd2c1477b7bf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dycine Pharmaceuticals Ltd,40eec344-f7a9-465c-b88f-74e9d170b419,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zunison Healthcare,1dba22a4-1d55-42bc-8dc8-1f1dcbab782f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lloyd Healthcare Pvt Ltd,848a5bb6-b813-4a5c-86c8-a3ccef82c9aa,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hindustan Pharmaceuticals,010100eb-06ab-44fd-a6e6-4344ef569071,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+TBG pharma ltd,38f3ac88-6837-4ed1-aa38-2baf2a32dc42,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Winmark Pharmaceuticals Pvt Ltd,e91641f1-a2d7-405c-8065-846023eaae1e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medopharm,559cd546-c9d0-4713-a47b-631717243087,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Waterley Pharmaceuticals Pvt Ltd,c98ac230-54d0-4766-b6c8-9c44005e2ddc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Precia Pharma,762334bc-81d7-4607-ace6-1207c9c71331,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Matias Healthcare Pvt Ltd,219f2622-2f0d-4962-8399-a13e8f3b4011,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Andro Lifecare Pharma,a8c2c602-9be8-47b3-971b-4ab5ac04f16a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aceon Pharma,0d4058ac-8ebd-4462-b29b-e6d1cf43aabb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+KRP Pharma,b770c060-dde9-49ea-af6d-60e4d5a55317,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dr Cure Pharmaceuticals India Pvt Ltd,438e1d34-8d71-4742-a91d-26a52bbd804b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eraas International,98eafbe0-53ec-4f2d-b9cb-fa3db858daea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Deon Healthcare,fbadd7e3-d866-4fcc-a64a-9d7c3df53cc8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alaxia Healthcare,7f30bf85-59d7-4430-95a3-1235e0fa08ed,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Softdeal Pharmaceutical Private Limited,1ddb3a7e-c934-4e41-be99-1657937d2661,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+C M R Life Sciences,931f48e9-2250-40e9-842a-feea4a9dd5a7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sentiss Pharma,6fa330a0-d831-4f74-a1de-359ab8ed689c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Optho Pharma Pvt Ltd,eb75b71a-66f3-4fa8-9574-95ad59872560,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Baxalta Biosciences India Private Limited,3873d7be-a95a-4628-a4d3-c5edd2a8430c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MSD Pharmaceuticals Pvt Ltd,c4af7dd9-967a-4ad1-9c76-d1db9e2fd868,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+P R G Pharma Pvt Ltd,91a09531-6598-472a-9490-509c0f6b8099,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Universal Pharma,769539a8-5767-4119-b5de-66fccd653760,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Psycormedies,ea7adb39-2ec3-4df1-bbd0-a3d9469a8de7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Goddres Pharmaceuticals Pvt Ltd,585077ca-834c-4c15-8efc-c97016872cde,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mediart Lifesciences Pvt Ltd,606fbe5e-047f-4a38-b8ac-320221f9f053,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unicure India Pvt Ltd,86ddb636-2e55-47bc-859a-a594c626eb08,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+BestoChem Formulations  India  Ltd,8ddfeecb-1b9a-4774-b127-1744d463b638,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alcon Laboratories,3a9c027b-b7cd-49ba-a2b0-f452bb114416,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Skin First Cosmeceutical,a60a22fc-c48c-4f2c-9102-63e565beb439,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indi Pharma,1102c1fa-a391-4f68-9e8f-1dfd18b91592,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dolphin Laboratories Ltd,5b78b24f-c1d2-43f9-941d-181e409d78ed,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Meridian Enterprises Pvt Ltd,71f9a53d-471f-4f45-812c-f6d2a7b1bfbb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nri Vision Care India Limited,d51a741b-0c9f-44ef-8354-c836706ace73,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Encore Pharmaceuticals Inc.,f62363ad-6697-47b5-8bdd-52381701c310,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+La-med Healthcare Pvt Ltd,3d662b4a-8437-4a17-8c0e-08948e759e20,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+V R Med Healthcare,3e057539-da6e-4594-ac7a-d48ebc1396ce,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+ADN Life Sciences,cedfc079-6515-4cd7-895f-fa33b1aee5da,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Connote Healthcare,81d62922-ee12-4382-8357-f0efccf55e15,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aspen Pharma,a0de08fd-12ed-46ed-88e3-d3e033256ef6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Merit Organics Ltd,f62346b2-5214-4f81-a7e1-c281633d5c7c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lundbeck India Pvt Ltd,bd892155-acb9-4164-89e1-d04bf770ee22,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mayflower India,7a8d46bc-44e9-41d2-89c2-e6c3d325b4b4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermakare Pharmaceuticals Pvt Ltd,2c4e169e-0c04-467d-9d5a-cdc511826d1d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Paviour Pharmaceuticals Pvt Ltd,d8ae3bbf-b4cb-4b37-9dac-df8da48d4588,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Intel Pharmaceuticals,d8814a92-e022-4f6e-afe7-5af2a7ae868e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Syswin Pharmaceuticals Pvt Ltd,8d2ec7ab-da28-43bb-9026-b2c73942fc99,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fibrica Healthcare Pvt Ltd,48a56825-7101-42bb-8289-af97578bc79e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+La Med India,41498c73-15d4-45ed-82b2-9eee2bb2f72d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elcliff Formulations Pvt Ltd,e8a7ea7e-2ddf-4ca5-96be-366ae0a05934,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Makers Laboratories Ltd,dcad38ce-e860-465a-a1c2-16d78a83f00b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vaishali Pharma Ltd,3da6c5f5-c92e-412c-9cde-981775a32411,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fhm Pharma Pvt Ltd,047a5cef-8342-4fa1-9f00-a7c865882716,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Karnataka Antibiotics & Pharmaceuticals Ltd,66d71777-ba6f-4b75-8318-b2ae28260241,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wardex Pharmaceutical Pvt. Ltd.,c4029fc4-575c-4d75-b43d-d7ebcdaec8a2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synmedic Laboratories,a94b296f-e177-49b2-a886-abbb98de8320,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Boehringer Ingelheim,b459205c-6f01-47cb-9ab9-399751de43ef,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bluemed Pharma Pvt Ltd,1eb5fe01-bdd5-4cb4-a3a0-4b28539d72e8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Galpha Laboratories Ltd,fd49f607-e8f2-4839-9747-81327c517974,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Swast Aushadhi Seva Generic Medicine Store,82d948b8-526c-4f5a-a8a3-3ead51708b29,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jupiter Pharmaceutical Ltd,a9c3ed00-18e5-4184-b430-b5ed98e4c6da,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mercury Laboratories Ltd,528ddd31-f54e-4a35-8ade-e505f59e6e65,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Meracus Pharmaceuticals,9844284f-8f12-4cb4-8f22-a05313a46a1f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Genspec Lifesciences,2b95cdc4-2e6e-4c78-875f-d3f6018fa634,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Saffron Therapeutics Pvt Ltd,b0093660-1dce-4381-9d8d-1c1b61eed70a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Signova Pharma Pvt Ltd,74d03094-bffd-43f3-aa4c-d0c84d9ffbda,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synergy Pharma Formulations India Pvt Ltd,ccdfa647-19c9-45cd-819a-1dca75cb3737,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gamete Pharma Pvt Ltd,28289493-b2ec-42bb-bc5d-09f77b86194b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gufic Bioscience Ltd,b2356083-f932-410c-a226-6e6b67d6f550,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sandika Pharmaceuticals Pvt Ltd,5d7a3566-2e2f-4105-8e01-f751507f944c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Viento Healthcare,59044a50-b315-4814-8ced-3a32e712761e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Frankfurt Pharma Pvt Ltd,c482789e-c5fa-4eee-a699-ae3cee45b731,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dales Laboratories Pvt Ltd,58834567-2ce3-48ed-bcb6-95d25de51f90,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alive Pharmaceutical Pvt Ltd,33ab0b77-993f-46c0-929a-897dcd3d6ba1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Akognos Life Sciences,d274b057-461d-44d2-a3f0-5b3f9f6de353,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mebio Labs Pvt Ltd,2bf414cb-8a75-4dbb-91d4-14dd6a525b28,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tycoon Pharmaceuticals Pvt Ltd,26ef9b24-11d5-445c-ba0c-5d2eebe71037,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cure Quick Pharmaceuticals,842a19c4-01bf-4dec-9b20-a24e093842e8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shine Pharmaceuticals Ltd,a50f23cc-82b8-4956-b1a6-2ebb161a437a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Baxton Pharmacia,97e926a7-34a6-49b0-be86-ced074ffca6e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zeno Healthcare,95582826-a9bc-4a73-8c9a-5b75a3889a84,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Icpa Health Products Ltd,48c8ea77-67ce-40d7-8a4d-255a381a15fb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dollar,7aee6df1-3e68-4d39-b005-e38ed1f7ca74,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Neomedix Healthcare India Private Limited,e07893f5-e7bb-4ba2-a95d-674def717b6d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eli Lilly and Company India Pvt Ltd,5ef694c0-19d3-47bb-ba6d-56a2d5f4fa22,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Comed Chemicals Ltd,88c236b6-573e-43ab-882e-3eba9cad6191,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Somatico Pharmacal Pvt Ltd,06886614-4626-440e-b097-c0a3cfb009f3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Laborate Pharmaceuticals India Ltd,9edb843c-087f-45b0-95ca-9f403d8aa59b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Santen India Pvt Ltd,e2ed9b27-862d-46b9-8a31-bfa4048fa309,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nouveau Medicament Pvt Ltd,e9db1cfd-deb3-4794-9bf6-6c45deb0bc51,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sapient Laboratories Pvt Ltd,ff14dec5-934d-41a3-a02c-9b0631f80a5d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Apple Therapeutics Pvt Ltd,c286e6e1-9f7b-46a7-a845-d687ab9462ab,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mil Laboratories Pvt Ltd,429b62d9-9a69-4c96-9bb4-0445a7c8f4f6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Grevis Pharmaceuticals Pvt Ltd,fe345855-a855-4505-ba3d-7040b2a08342,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nutratec Pharmaceuticals,6eb08bb5-c0e3-4613-a41c-74a2ed07b1a3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bio Swizz Pharmaceuticals,ea667488-7c30-4ce6-b41c-7b17c70f7ff9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nexeum Pharmaceuticals,d09df3e5-69c2-4755-83e1-497233a1e521,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hicare Pharma,9ae1fd51-eb8e-493a-aaeb-f77f3f18ad2c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jarun Pharmaceuticals,396fd7f3-fb34-409a-8b84-8f94f6f06358,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ankaa Pharmaceutical,29e618ad-ad58-4a9e-8f76-c3e1f7ab9d88,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Panbross Pharmaceuticals Pvt  Ltd,d961d3e0-3597-4061-91e9-086d17ad8530,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gracious Pharmaceuticals,c470fe75-da17-4042-9399-5c346084e016,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Yaher Pharma,0f3a57de-c258-4bf1-b449-7672be748fc8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Deevens Pharma,e8ffc432-0ac7-42ef-8326-8b923e873567,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Opticarma India SMC Pvt Ltd,423047fc-d65c-489e-8cfc-255ebbb40361,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Reliance Life Sciences,93862bfc-d8bf-4c83-9c26-7fca0e451fa9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sterkem Pharma Pvt Ltd,5827af43-982e-4c5b-abf4-c99bb7be4ade,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Winston Pharmaceuticals Ltd,753994c9-c9c5-4577-97ba-9b584da96902,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Parnasa Mediworld Pvt Ltd,3fea9da0-14d7-4e7f-94ff-3bd9481248d5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Butson Bioscience,b3ccb594-23c3-42be-b1bc-7b85b7bbb751,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lark Laboratories Ltd,aed0e318-d637-4670-a031-490adf750422,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rowan Bioceuticals Pvt Ltd,ba67d59f-8d05-4c74-9175-7e478193b371,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Domagk Smith Labs Pvt Ltd,377eacd5-8fa2-43cf-ba58-0621fdeb8f3e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MRHM Pharma Pvt Ltd,0b929482-f861-4774-87fc-0585b807c937,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fresenius Kabi India Pvt Ltd,396c6e11-60a4-4ae0-b950-a708f48d5375,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Assure Lifescience Pvt Ltd,8815c90c-ada2-41d1-9219-eaaacdffcd8c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Oziel Pharmaceuticals Pvt Ltd,fb1c9c3e-721c-42e2-a4fd-cdfc5e2de12d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Laxian Healthcare,41b0d5c7-ac93-4e98-94f1-3ed66f70fef6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Salsim Pharma Pvt Ltd,dabf563d-d909-4e75-ad0d-b006a604d32e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Seagull Pharmaceutical Pvt Ltd,a3da6f9b-ada0-4c1a-b562-b5af463542d5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mitoch Pharma Pvt Ltd,829bf527-8401-4aec-a8ff-47220d851bde,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mesova Pharmaceuticals,772932d2-6ed3-4666-8e90-d2cc0fbc4971,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+GBK Healthcare,c5041532-743d-45b1-9fd7-0a0495bdee63,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Invision Medi Sciences Pvt Ltd,4fcb7d0b-a2f6-45ff-af75-287c02dc1d9c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Syscutis Healthcare,6c6f4256-8f31-4211-a501-1fb56e74fa04,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bharat Biotech,08854181-d6b5-4441-8622-06b3e38e53d8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Maxamus Pharma Pvt Ltd,56e8c1b2-ba3c-4bac-8084-8c9998cde9c6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sowilo India Pharmaceuticals Pvt Ltd,ab9f4c5b-624d-473d-b59f-d49e33db289d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rencord Life Sciences Pvt Ltd,35b5349f-ad3d-42bc-8ffd-2d934d90abe1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Oriva Lifesciences Pvt Ltd,0bd44114-5830-4515-89d6-fd5c7775b452,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Maestro Healthcare Pvt Ltd,0f8e7b97-e257-445d-9e5c-b4af5cb06390,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Doeshealth Systems Private Limited,00b05e4d-58d0-4bf2-8320-87ab93f913c4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sanus Life Sciences,64592910-8f45-43c8-866f-4f3531d9f2f8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sonika Life Sciences Ltd,79ae07bf-e6b7-467f-abf1-092fce928b58,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lyra Laboratories Pvt Ltd,431ed4a9-22f7-4519-892e-79492ea388c8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cutis Dermacare,285c16b4-9e67-4965-bd8d-c0223a7a7269,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Genix Lifescience Pvt Ltd,19bd1537-254d-4b75-a179-874deca61e05,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synergy Diagnostics Pvt Ltd,9c767e6f-c3d3-42bc-bc9d-626a257c7fc8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Forman Medics Pvt Ltd,949fa817-5c96-430f-b5be-cc388c8d5907,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bionova Lifesciences,d51930ff-c454-4ace-b823-888ad4a18191,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kuresys Labs,39ee89bf-dbc3-40b8-9a0b-24018bd2b73b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Regaliz India Ltd,3035d220-f1a6-468d-8bf5-2e1b1a4225ea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Inex Medicaments Pvt Ltd,2f2cb126-3488-4d73-8570-4d6315b5ec3e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Arjan Biotech,48a4eb9e-c419-41ff-ace3-134a29d10273,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nanz Med Science Pharma Ltd,defc3de6-a14c-4128-8c99-ff7aa495d9e4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ektek Pharma,181af979-4fa1-4794-a8f8-8ef1c8aaf5e8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Panzer Pharmaceuticals Pvt Ltd,82388685-131d-4079-ae6c-c2ec929cafd0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermont Pharmaceuticals Pvt Ltd,31170756-9ad5-4685-bafb-2ee8ed88945b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zytras Life Sciences,e93fb694-7fe8-42ae-a9cd-72b63ef59cfe,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Floreat Medica Pvt Ltd,22e82708-bb54-4bba-8f8c-34963e230439,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Scinticaa Pharma,a6af62e9-11b7-4958-a7aa-19f8c206312b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hetero Healthcare Limited,a791a970-b43a-4b91-b7e6-e1da745e235a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cachet Pharmaceuticals Pvt Ltd,4c2d7b60-e1ae-48c9-8ed0-6ae42e41a21f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dr. Morepen Limited,d75b8e43-51ef-42d2-8c22-bbf79c758fca,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+General Pharmaceuticals Pvt Ltd,6cd94551-bb2f-4051-9ba2-68015c3d9012,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Duckbill Drugs Pvt Ltd,c57d45f6-ad50-410c-a3c9-0072161ae58a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mapra Laboratories Pvt Ltd,cb87f78a-0a6e-409b-97dd-a3f1a2d2f874,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sanogen Pharma Private Limited,56d29fe2-ba46-4b14-8789-d3011afcbccc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Organon (India) Ltd,27a3da1b-14fb-4caa-ab6f-9761d59db5bb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eright Healthcare,bfe4373d-696b-48af-ac9d-ca55faa2b941,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unimarck Healthcare Ltd,11a4e49a-2576-4bca-8766-14441a93506b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sundyota Numandis Probioceuticals Pvt Ltd,4285206a-3eb6-4e82-8752-28e5dcbf721f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Protech Biosystems,c6f5799b-e9e5-4bfc-bcf0-91d16c6f1c77,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kruger Pharmaceuticals Pvt Ltd,886fe179-d047-48ee-b439-b140c51e7824,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Optica Pharmaceuticals Pvt Ltd,d0ebe5ae-f974-4312-a41b-084ef8f1e9c4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Resolute Healthcare,46e032d2-f5db-4062-b9be-af8e0703de8b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eyekare Kilitch Limited,0786b774-57f5-4c76-862d-acd8d7177842,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Global Dent Aids Pvt Ltd,b501dcb1-733a-4946-b4b3-360803504413,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zodley Pharmaceuticals Pvt Ltd,4eed5ec3-0d85-4006-98dd-53f6f1df0e21,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Real Care Life Sciences,c1b561c7-6d35-47d3-892b-ac111c23f65e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Century Life Science,750536bb-2db8-4b31-8aa3-e9d1b531cb15,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medicom International Eyetech Pvt Ltd,2e7d1ca6-e1d4-426c-81c7-e521ee85c119,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+LifeSurge BioSciences Pvt Ltd,1b575483-3b1c-4c10-a3e3-1073ffa50356,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Astraea Life Sciences Pvt Ltd,d4cb218e-efbc-463f-9803-1af80dbb323e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vbrace International,7118371d-df14-4c02-9cfa-d0ed7fc4ca56,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ochoa Laboratories Ltd,b588cf40-d652-4186-9a4a-71c859ab091c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Onerous Pharma,745f7ff4-32b3-4637-9494-9a0a6ab14648,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Strides shasun Ltd,30c0fca6-9563-4ef7-be41-5c52ce0ee7dc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lakshya Life Sciences,1edd8e6a-c659-4220-8ab3-f2b77bd7d3b6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mediwin Pharmaceuticals,241d9d3e-cd18-47b6-a597-d707a13baa93,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Snig Pharmaceuticals Pvt Ltd,571b8e13-c5ba-46f2-996a-d4e13fd5bcd7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Care Pride Pharma,37a261c3-8b9f-40e3-8449-31809ddd80f8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rivan Pharma,cb33205e-e6ce-470e-bb38-59c26ae5652d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Novazen Pharmaceuticals,d0229fe7-b4b0-46c0-85b8-5d746f30ef43,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Laures Pharmaceuticals Pvt Ltd,edfa0eb3-cbae-46c2-8c58-54a5a3d7e84a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Leo Life Science Pvt Ltd,09c0bd43-6b9f-447f-8c11-29f6a241ea73,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+HBC Dermiza Healthcare Pvt Ltd,a699df02-5d32-4370-a342-7b659cc669fb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biomedica International,ee26f36d-32ad-4861-b557-6d4911f83462,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Romas Remedies,0ed56d31-0e40-462c-8b47-05832c5524fd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shilpex Pharmysis,e08d928c-1e3e-4435-966a-bd3a82796598,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Universal Twin Labs,def52495-1d78-4ed0-9a9e-5b9fc917cb4c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Torque Pharmaceuticals Pvt Ltd,fd041dda-a99d-46a1-8575-4500b895b39a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pacific Biotech,1eaae3fc-1cf4-4944-bab0-a1430577e9ec,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Orison Pharma International,5ce42bd0-5091-4e2c-8dcc-c0d867cd0165,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Universal NutriScience,666b7414-2871-4bbc-aaa3-e2df5f4eb5bf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zeelab Pharmacy Pvt Ltd,67cf833c-0bc0-43b1-b286-42f897874f96,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Emcee Pharmaceuticals Pvt Ltd,28b92f11-bad4-4ead-b6ae-8b437a58ef2f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Anhox Healthcare Pvt Ltd,b8405368-8cf2-4ba1-8550-d1cc3bcc6ee7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vhb Life Sciences Inc,01900086-96f5-414f-b7fe-2f68707daa7d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Stanwell Lifesciences Pvt Ltd,81cffc14-121f-4995-b3ce-271e6675a57f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Concord Biotech Ltd,0dfc3ef3-efbb-4dd4-bf51-70cb9e86fbc7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alliance Remedies,60197c75-60ac-4f06-acf5-49e2f186b1ce,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mediste Pharmaceuticals Pvt Ltd,3f33cf80-86e4-4c03-9c13-846f9cf49ead,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rowez Life Sciences Pvt. Ltd.,a95fff88-d891-453c-bcfb-f8f1e9193e14,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medivision Pharm,3e446c68-e460-4c67-8f60-2490e1bfcdad,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dupen Laboratories Pvt Ltd,80717239-9ad0-4b21-9919-99bb3929b287,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mova Pharmaceutical Pvt Ltd,35e8aef3-0df1-4dbe-af70-9b5118e57d41,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Holy Lifesciences,b965b6ea-70d6-422c-b454-6ca245610cec,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mibsons Pharmaceutical Pvt Ltd,845d876a-b0e2-4b63-a948-da12fc509ce4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nexgen Rx Life Science Pvt Ltd,9616baaa-3b28-4267-9b04-12cababcc31c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Strivo Pharma Pvt Ltd,438f68e6-3bb2-4606-8310-9aa1127c7ce2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Uniprogen Biotech Pvt Ltd,6bf53fb0-b020-4244-a738-80e6e03dcbe0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mascot Health Series Pvt Ltd,cf9dc687-401e-46b0-af9c-d84c349eebd5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ikon Remedies Pvt Ltd,30a9a551-b1f0-4e04-8707-d60b1ff82246,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Calibar Pharmaceuticals,24127299-90fa-4795-a8c8-7a7f1a0bd731,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medileb Speaciality Laboratories Pvt Ltd,ee5850b8-1312-480e-a414-e8ac8e4eaf86,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Signature Phytochemical Industries,72303673-9a94-4589-8a42-370416abe1fe,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elis Pharmaceuticals India Pvt Ltd,b193a7dc-479d-4d60-8cff-d6d8a0cf137c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Walron Healthcare Pvt Ltd,610d8541-c9ff-4cec-9207-d1307dc74356,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Omega Remedies Pvt Ltd,bed35335-7a73-4c0f-91b8-dda22ba98b1d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Craza Lifesciences Pvt Ltd,29652e9d-e99c-4f37-abea-a18628a21387,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Celsius Healthcare Pvt Ltd,3da166eb-ab2e-428b-bdf6-40b0e23d4850,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Suncare Formulations Pvt Ltd,b9e70b97-a346-4e12-84e3-03b61ad27c77,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Coxswain Healthcare,e9966cb7-95c7-4042-8849-dc41aa010e0d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sharing Formulations Pvt Ltd,0462e195-c15c-48a1-938f-2ce2e3916f4e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Narvs Pharma,c4952f90-ab1f-4267-acbb-927fac7bb82a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zyphar's Pharmaceuticals Pvt Ltd,c721f19b-bed4-47f8-9825-b4f3cc442ba8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vanprom Lifesciences Pvt Ltd,6b40c1a5-b047-47bf-9a9b-1529f09c433e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Xena Coronus Health Care Pvt Ltd,bd09c30e-88ba-4e15-bf2a-77d2b6aaabaa,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Edura Pharmaceuticals Pvt Ltd,c1256ed0-8b7e-4b58-b115-443fa0560331,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ampra Pharmaceuticals,ad473530-4933-47e6-b113-fc7a7b882cb7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Schulke India Private Limited,98418ca2-3c29-442b-936c-5a77df9db078,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Saphnix Life Sciences,b68322de-aeac-4848-a1f2-5e7946679775,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mac Laboratories Ltd,f138e07f-5d5b-497f-9f6f-4fa540a94b5e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Era Pharmaceuticals,dada1357-8691-49ea-93f6-f27c645d99d8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bajaj Pharmaceutical,e6e7ebb7-4e58-40a9-a81e-4bac795b5b07,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Depsons Healthcare,49e815f7-cfe6-4364-a8b6-f855f5a5b8fd,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biotic Healthcare,016f349d-be19-423d-8090-46438af19193,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Procter & Gamble Hygiene and Health Care Ltd,77b61732-c386-4f73-91ad-b417523d5776,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wanbury Ltd,c7bd40db-cd1c-431a-bcb2-282bf14ef428,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Novo Medi Sciences Pvt Ltd,805f5c05-86c4-4828-8a4c-3fc0da2cf281,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Galcare Pharmaceutical Pvt Ltd,73192d54-e268-474f-9ad2-f1bb578cb2f3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wilburt Remedies Pvt Ltd,52c2242d-6cae-4eac-acb5-2e26dd6ce192,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medigenesis Pharma Pvt Ltd,63307085-6d5e-4cd7-8c4b-7311395ea7cb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmanova Specialties Pvt Ltd,17508c75-97a5-4d6d-aed8-5053af4a68e6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Roussel Laboratories Pvt Ltd,ac4df373-47a1-4525-8fdb-db8c7985e1e9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lavue Pharmaceuticals,f3561130-d1c1-43c0-8535-87ac576311c9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Doff Biotech Pvt Ltd,e50583bf-2241-4734-b629-251316c9e128,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zen Labs India,660d5a02-a30e-4099-95ff-ac45094e4aa4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nemus Pharmaceuticals Pvt Ltd,8eadc774-d2c5-40c9-bd1e-a5db2575175a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+AAA Pharma Trade Pvt Ltd,9b97e3f2-ad8c-46f7-a4d9-629c6b243c72,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Galenus Pharma Pvt Ltd,7a3dc9c2-31c8-41a3-9088-9945768d8d69,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Olcare Laboratories,5856f144-1941-494f-aaf8-ca5a4e89ab37,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jay Ell Healthcare Pvt. Ltd,bc472c82-e845-48f0-84ac-758b20479cb4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nukind Healthcare Pvt Ltd,1e01228d-ea7b-425f-b3fb-dae52de2296c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Solarium Pharmaceuticals,fe3c2519-c160-409f-9483-13083e738d78,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Adalbert Healthcare Pvt Ltd,ce6eb3c0-263e-4d63-9765-306e92c75cf9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nexacare Lifesciences Pvt Ltd,08f5d2cb-2a0d-4060-9e6f-075e7c41cff4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kee Pharma,46c6ec66-947c-4088-ace9-e2988b11cd5f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Arkson Pharmaceuticals,64c24694-e1b1-4a89-9265-5913d6e27734,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bellavita Healthcare Pvt Ltd,3cd2137c-83fe-42d9-b84e-ca6bdc3eb55f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gary Pharmaceuticals Pvt Ltd,24904666-14b6-4b90-bd9f-aa14fd4b45cc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Teknovations Life Science,46694016-f38e-4d2c-96f9-8d3286fabd4d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nicholas Healthcare Limited,a13878e0-28fa-418a-badd-5d5bbc08fe2d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eris Oaknet Healthcare Pvt Ltd,a08836c3-18f1-4785-b305-bf1fe2e7405e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elan Pharma India Pvt Ltd,51f3553c-b4b2-4615-bf37-9997dc896edc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+McW Healthcare,9c57fb33-9b8d-4789-a80f-a714c6a131c8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shield Health Care Pvt Ltd,ba8e008a-a614-4c86-a8f3-4d86b51b973a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nexgen Healthcare Pvt Ltd,8a1e89a2-5675-4b26-92e1-9ec81bd92f65,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Optimal Pharma tech,8af1e6cf-eb23-405b-984c-d2da88c26275,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sinsan Pharmaceuticals,74d521d6-3b71-412f-bce5-45cf90cbb9da,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Choroid Laboratories,16aa9429-db49-4d94-a01c-ecedeecb400e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Besins Healthcare India Pvt Ltd,a0892398-8966-4bf1-8123-b7ffac60e710,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Orn Remedies Pvt  Ltd,0401eeca-a764-40ec-9971-cd29f4c8813f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Indiana Opthalmics,11ef64e1-bc61-4c07-b250-52d5916ec20f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aksigen Hospital Care,221a8c5f-ab4f-4451-a2b1-9469a243761c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Glorious Biotech,cb507d1a-ab99-4154-99ed-3803e3b9c647,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+U & V Cancure Pvt. Ltd.,a5715d8f-77d5-4dad-bbcc-433876175219,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Luxica Pharma Inc.,a9da7b3a-6a0f-4897-8121-fd9bef4d51a1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bioplasma Immunological Research Pvt Ltd,abf9e3e3-c8a2-45d4-89e6-ef041aa7de9b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Prochem Pharmaceuticals Pvt Ltd,aba4a036-7a96-4865-9a2f-a0c88125478f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+KPH Cosmos Pvt Ltd,c3e3655e-0c18-4328-b355-76eb9ace9633,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Flaron Healthcare Pvt Ltd,9573ab32-fed0-4420-bb02-dcbe81403cae,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Senechio Pharma Pvt Ltd,b9fb441d-8d23-410b-8d83-a95c31811642,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Knox Life Sciences Pvt Ltd,b3098cd9-f203-4e3b-a3be-75a76f6c2dcf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Smithways Oncology Pvt Ltd,7c34be85-3b1e-481d-819e-c812ba711ebe,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Daksh Pharma Pvt Ltd,6a05f13c-0c6e-425a-97ab-c9caf1419677,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mac Millon Pharmaceuticals Pvt Ltd,f3faf9e0-6bdb-4ce3-9f2b-59d2fdecf41d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Cadell Healthcare Pvt Ltd,06871d9b-0193-4c55-97d6-d6c16a1c4465,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kivonyx Healthcare,357df971-a105-4624-9b53-485d12027b22,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Oxania Healthcare Pvt Ltd,afb80f1f-945d-4c68-9633-d3a13213d87e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Genetic Pharma,5ecceddb-e862-4f28-9653-e5ce7d003ca6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Unichem Laboratories Ltd,b053c3ce-c9ec-4611-b837-9e1a41521691,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Astellas Pharma Inc,f65df279-6a5e-4984-a385-182d62bc15b4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Strassenburg Pharmaceuticals.Ltd,4e76e63a-b568-4133-8dcd-b8648a3ed6eb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Siesta Pharmaceuticals,2343e04d-d8c8-44d6-b20c-f934200bf6ec,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Endocard India Pvt Ltd,1e6bce0d-cf45-48b1-8955-1c25f8a62cba,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mitis Biomedics Ltd,71898760-7bb6-4459-be93-a233e7aace60,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+VIVO Life Science,d33788e2-ed7b-4c09-ad75-17d80d9a9a13,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+OSR Pharmaceuticals Pvt Ltd,d7ce08e2-3649-4b5d-bc91-252d9162242c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Scorleon Pharma,eb320845-b2f8-4568-a7d3-c6d4c83aa4eb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+PlasmaGen Biosciences Pvt Ltd,07dc432d-863a-495e-8094-f35edfd0eb69,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Klar Sehen Pvt Ltd,72b10b0b-b417-48ff-bb96-50363ca4fc93,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Hn Cure Pharma Pvt Ltd,c78bd573-5e5c-417d-a7ca-025c0e39f15b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Winsome Bioceuticals,5db3ce29-10d2-429d-b292-5dc2545c1ef4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Matteo Healthcare Pvt Ltd,d2910a12-3114-43d5-8a90-0cb93247376f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Winsome Laboratories Pvt Ltd,c9df4bb5-31f0-4aaf-95fb-1eefd213be00,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shelon Pharmalabs Private Limited,c22ef8e4-434a-452c-bcc0-2d0089ad0dd5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bell Pharma Pvt Ltd,82cc5c72-d29d-41ab-ac3c-de328cc3b7bf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medsea Healthcare Pvt Ltd,de7bf14f-f5e5-414a-be7f-971dff789a80,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Estragen Pharma,14a3bb1e-4418-4aa6-926f-0642834834ec,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Everen Healthcare,eeb9bcbe-9218-4d6b-9b19-badad60baa09,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+GH Vision Care Life Science,c05d7e2d-de07-460e-8ab7-b0fe606e183a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Elsker lifescience Pvt. Ltd.,9ef9aeea-73cc-4427-ac8b-6dca56d64a58,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Linus Life Sciences Pvt Ltd,74dea8ab-3a99-408e-a9d1-83edec061796,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ethicare Remedies,f77b5cc3-b8fe-4990-b1a3-90e5ebfbe90e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biomed Pharmaceuticals,4e822a03-389c-4ecc-a946-8dc557d26a8c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Boots Lifesciences Ltd,aeb2bb71-a051-49ae-9058-fe0dfd4f2179,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medlius Pharma Pvt. Limited,d8504f36-248a-4f44-b556-74b38222d035,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alvid-Indo Corporation,57243c34-e190-4e12-95f7-40e7e88afeb7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Astra Labs,9e98e02b-6c6e-4da1-b83a-0e08e7eb4b66,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Nexgen Pharma,fcccab65-03f9-4056-bab8-042f788a703d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pharmasynth Formulations Ltd,eedb82e7-3f9e-4c90-826d-7b8b1854288d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Tricos Dermatologics Pvt Ltd,cf84df95-935b-462b-9374-66ec7b755047,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mezzone Remedies Pvt Ltd,63a05a31-01da-43a7-a51c-f84cc53f1f30,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Auftritt Healthcare Pvt Ltd,9ee1fa60-8e93-4be2-bc71-f24f82b670f8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Paras Impex ,7007d76a-9449-4fbf-bafe-977657ddf2e9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Jenome Biophar Pvt Ltd,0844582f-1e89-4836-8c61-ef62769db434,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Apotex Pharmachem India Pvt Ltd,2bbb4f90-2b11-4f8e-95dc-192b244d0cfb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Fluense Pharmaceutical,a45f96b4-e2ad-47f1-82a1-7692fa6d05e3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Akcent Healthcare,eae8bbad-7e63-42c3-ab1e-9c6f7f20670e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rely on Pharmaceuticals,be3a1640-68e8-4563-bb29-3fcd66aab71c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Reliance Formulation Pvt Ltd,808bfb6c-a69c-4d65-a6bb-4a719fb227d9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Strimed Pharmaceuticals Pvt Ltd,e193f74b-3666-4945-a4c1-a2ce8f9cbe20,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Excella Life Sciences Pvt Ltd,d257fe41-376d-430c-bb08-a93451ebae8f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Rostrumed Biotech Pvt Ltd,2491313a-0454-4ed6-a186-2e9909f695a4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pure Science Biotech,77441132-bed1-4dd7-a930-87333aee794f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Shrrishti Health Care Products Pvt Ltd,3ee7b11f-7147-4606-a1e2-9949fda12338,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Care Organics Ltd.,a2f6275e-899f-4e8e-be6e-15d2a7d47d51,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Healthyways Pharmaceuticals pvt Ltd,6e9b1253-cbe7-4d02-b62c-40275a6341e8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Daylon Healthcare,b9d08326-acd7-40b2-87f4-16b065b7bd05,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dermarex HealthCare India Pvt. Ltd.,89a09ff3-6467-4192-8f39-6734fc97bf8a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Prosper Channel Lifescience India Pvt Ltd,a260d65c-b956-46a3-b642-848ec5b84571,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Eskag Pharma Pvt Ltd,8c744b65-f22b-4826-a914-f17580e6f23e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Paras Pharmaceuticals Ltd,32546458-73dd-4749-b95d-55daaa4e8c26,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Berry & Herbs Pharma Pvt Ltd,c5cd2d0a-4ad8-4979-a71b-d42e36d362f9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synthergen Therapeutics Pvt Ltd,df8a87a9-f77c-4551-b5b2-2760b5d30171,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+GENZYME,e0b04bb1-c319-4b72-8807-81cefa73be60,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wisteria Healthcare LLP,bdddfa38-570d-40f3-a276-f0d9c10a6708,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Leo Pharmaceuticals,eac54c96-0773-4265-9ba4-18afca9db3f8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Parker Robinson Pvt  Ltd,fb851837-0ef0-4f37-9689-d0229b6e86f2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mars Therapeutics & Chemicals Ltd,001124ef-c0c2-4eb8-8240-4c301aa71868,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synovia Life Sciences Pvt Ltd,a9cc9aa3-8b31-4b68-aab9-5751e164f382,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Raptakos Brett & Co Ltd,3272af9d-cc82-478c-9d4c-a8b708455ff4,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gms Biomax Medicare Pvt Ltd,6ff38764-0077-443b-83db-39a405b31acb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Pretium Pharmaceuticals,8c8cda87-43aa-4ece-bbff-78e37efe0bf9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Magnachem Pharmaceuticals Pvt Ltd,71098fe0-5306-4955-9db4-fe1e3c7edc93,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Integra Life Sciences Pvt Ltd,02d67bb1-9b09-40a2-b27e-96ed3a81a01d,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Resilient Cosmecueticals Pvt Ltd,7f455142-51dd-4c0a-8d64-f7a6492daf86,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synovion Laboratories Pvt Ltd,6ca117ec-06d2-41e1-9c1f-5714d5e0011a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Curagen Biological   Pharmaceuticals,eb77edb2-b3f3-4824-a59b-848256acfdcb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Enrico Pharmaceuticals,7aa822bf-0655-43ea-9dcd-7adb55d58988,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+UCB India Pvt Ltd,125d11f6-ac79-4dc6-85a3-b0da4012ad9c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Srigen Pharmaceuticals,0912da1d-8b82-4511-a48e-6aad92fc592f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Sarvagunaushdhi Pvt Ltd,1680a1ee-af3d-4b50-ad47-62cb72cf24c1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lifeline Remedies India Pvt Ltd,7f2dba25-485a-4248-a894-fde267f63a6e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Seraph Life Sciences Pvt Ltd,32385fc4-4eb1-4134-a1ba-282955b639bf,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+SG Lifecare Pvt Ltd,09eb7701-1ad9-440c-a136-9283cc2476e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Texas Biotech,ea87953b-a254-4b53-8263-8c4ef4adf930,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bio-Med Pvt Ltd,98088e6c-6acb-4edf-bc2b-464c7f48816f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Mavin Pharmaceuticals,af74ac33-4385-4fdb-b6be-7ec00abb0201,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Truworth Healthcare,efe2d641-7ae1-4bbb-b451-9bcd3186d733,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Dr Willmar Schwabe India Pvt Ltd,33488091-1f1b-4865-9d00-aca176db27a2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Lividus Pharmaceuticals Pvt Ltd,3b87b889-a516-49cf-9448-4903f0d43ff1,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Alchem Phytoceuticals Ltd,8ae18294-88a7-42e5-8fd6-aae2e8c3c7f9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+HiGlance Laboratories,cef5f511-42ab-4f5e-b04d-c77f8677f255,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Theia Healthcare,a9d59c3c-2c3e-4bfe-aa3e-cdff5c11fc26,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aretaeus Pharmaceuticals,4fbc83ad-d745-4a42-9b2f-701f1f3b957b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Triton Healthcare Pvt Ltd,2e0532cb-e222-4261-b019-0077b90035f7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Medpro Biotech,bb17bbfe-0eab-40f5-bc54-b28743f23670,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Drakt Pharmaceutical Pvt Ltd,e1b899c2-26ac-479d-9713-5c00c6d3b3d3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ashes Life Sciences,0e733fd7-7617-4d2d-bc5c-be5514c372d5,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Austrak Pvt Ltd,b1395b7f-de88-459d-807f-5322540d3a48,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Heveren Healthcare Pvt Ltd,e7974f45-cdc0-4d34-a6e8-3ac89360d5f3,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Arlak Biotech Pvt Ltd,1a954fb1-9076-45af-9f4d-42dacfe566b0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zhenpi Life Sciences Pvt Ltd,2acc3d04-6114-4167-a622-991a6c6835a8,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Caryota Life Sciences India Pvt. Ltd.,626b7033-9c66-47d0-91d4-7c9ece40c175,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Arrient Healthcare Pvt Ltd,8b0de1b0-fe9d-480d-bde1-b26fefd26329,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Telic Pharma,9e25d64c-0118-48a5-b79e-ce9501580e9a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aprazer Healthcare Pvt Ltd,ddbc11c3-ca1b-4816-bd65-bfcad64d057e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Taj Pharma India Ltd,6da5f1ee-f497-4ed1-8cae-bcb36f2798da,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Healing Pharma India Pvt Ltd,19308844-6808-43d0-af7a-21947227dcee,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Gold Line,f0f849f6-b9e4-4860-9d4d-dd28ad6b93e0,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kinesis Pharmaceuticals Pvt Ltd,a507c1ba-cd43-4e28-ae57-4689fb1ef3d7,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Syncom Formulations  I  Limited,5c9a6f4c-cd0e-48a7-987d-4e2952b09e52,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Intra Labs India Pvt Ltd,ac2e5261-c189-4cb0-9958-2ca36d2b69d6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Synchem Lab,a303460e-e789-491a-9f42-fc2d2287565c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Marc Laboratories Pvt Ltd,8448f83b-060a-4b7e-8179-4a3843bb6e9c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Richfaith Pharmaceuticals,cdd13ecd-60b2-4610-8124-07aca9f03a0f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+RSL Bioscience Pvt Ltd,91e7f7be-3b6a-4fff-815c-081390bcb3fc,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zelleven Healthcare Pvt Ltd,b1e482c2-8ad3-411e-b8b7-1c8b2e22b28a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Kriven Health Solutions,e3eb97f7-54d2-4101-be4a-9a9caef05b98,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ultichem Pharmaceuticals Pvt Ltd,991e95c6-a800-436c-9e2c-3c8c861fed75,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Aurolab,77e748b9-6dc6-4975-8f07-10a398f89cbe,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vibrant Healthcare Pvt Ltd,143ab51d-11b8-4a94-86ee-231fbacce774,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Colinz Laboratories Ltd,5a8821e5-411c-4ecd-aed4-cbad9b03103e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Viwacure Healthcare Pvt Ltd,fe9beace-024b-42da-9279-221f3db4fb8e,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vitabolik Pharma,78cda9b7-f1bf-4982-b717-36c8acb3e5b6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Zelleven Pharma Pvt Ltd,0104ea30-b543-4ee7-a6a5-9e6c5517559a,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+MidasCare Pharmaceuticals Pvt Ltd,3cee6390-88ce-4533-b96c-97412ada8dea,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Ardent Life Sciences Pvt Ltd,d34f81e6-4a8a-432d-8819-3320b9330b77,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bionucleus Pharmaceuticals Pvt Ltd,f7ddf9c9-c024-400b-9290-0176f117adcb,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Santis Pharmaceuticals Private Limited,772cd9cc-1dec-441f-b152-48eedb6ee7be,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Krishna Life Sciences,f44a854a-8624-4c71-abf1-2c1126781864,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Vkan healthcare,20c5f273-b641-4763-a90f-88f3f5e20414,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Biomiicron Pharmaceuticals,7a4ecd3a-f0c8-4ea8-8791-45339d4b4977,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Syndicate Life Sciences Pvt Ltd,6230d800-e479-4c05-92b3-053ffe53db2f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+URSA Pharm,d071a396-760f-4542-808b-62e97e6bbc7c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Wellicia Pharmaceuticals Pvt Ltd,7861096a-8b98-4e95-9e2c-71fbee25ac5f,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Torway Pharmacia Pvt Ltd,03190d18-c449-4a10-85fe-3166b8f7c9d9,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Texas Pharmaceuticals,7f721845-0341-42fa-b0fa-5043531f2783,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Malvern Pharma,3fc143ab-fd25-4349-8102-3eba24ddc61c,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Clementia Pharmaceuticals Pvt Ltd,40e580aa-cc9d-4298-a489-89e5d963da05,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+New Medicon Pharma Labs Pvt Ltd,8ace8e94-b0b5-4d5b-bd81-d92c68a9100b,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Bio-Zenesis Healthcare,02da9cd2-c511-42db-b2ee-343f279814b6,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0
+Minova Life Sciences Pvt Ltd,c9233278-e3fc-420e-baa8-8bf7df475fa2,https://res.cloudinary.com/dwahjkgbk/image/upload/v1761570652/Screenshot_20251027_160704_Chrome_lzsssz.jpg,0,0

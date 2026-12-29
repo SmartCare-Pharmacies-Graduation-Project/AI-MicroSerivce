@@ -1,0 +1,52 @@
+# Model registry — every model artefact SmartCare-AI loads, with a pinned identity.
+#
+#   path + sha256   file-based models. `python scripts/verify_models.py` and the
+#                   `model_checksum_verification` flag fail on a mismatch.
+#   source+revision Hugging Face Hub models. PIN `revision` TO A COMMIT HASH for
+#                   reproducible builds ("main" floats and can change under you).
+#
+# Updating a model:
+#   1. replace the file / bump the revision
+#   2. run `python scripts/verify_models.py --update-hashes models/registry.yaml`
+#      (prints the new sha256; copy it in) and bump `version`
+#   3. if the *embedding* model changed, vectors in the DB are stale ->
+#      `python -m Jobs.rebuild_embeddings`
+#   4. open a PR — the `ml-quality` workflow re-evaluates the intent classifier.
+
+models:
+  embedding:
+    kind: huggingface-encoder
+    version: "e5-small-v1"
+    description: Query/passage embeddings for semantic search (E5 expects "query:"/"passage:" prefixes).
+    source: intfloat/e5-small
+    revision: main            # TODO: pin to a commit hash from the model's Hub page
+    required: true
+    dim: 384
+    max_tokens: 512
+
+  intent_classifier:
+    kind: sklearn-pickle
+    version: "intent-lr-v1"
+    description: Logistic-regression "is this a medical query?" gate that runs on the query embedding.
+    path: App/ML/ai_models/LogisticRegression/intent_model.pkl
+    sha256: 68376ed3e4220ddc57429fac7a70aa4259d52d08f1e537158ac8d9d97772096a
+    required: true
+    input_dim: 384
+    trained_with_sklearn: "1.8.0"
+    trained_in: EDA/notebooks/05_med_query_classifier_train_mode.ipynb
+
+  drug_detector:
+    kind: yolo
+    version: "yolo-drug-detector-v1"
+    description: Finds the active-ingredient region on a medicine package photo.
+    path: models/drug_detector_yolo.pt
+    sha256: be734652b735c5bb5dc7bd65b879862af6b7fc23553ab330fd9337cde63c9941
+    required: false
+
+  ddi:
+    kind: mr-gnn-checkpoint
+    version: "unreleased"
+    description: MR-GNN drug-drug interaction model. Not in the repo — see models/README.md.
+    path: models/ddi_mrgnn.pt
+    sha256: null              # fill in once a checkpoint is released
+    required: false

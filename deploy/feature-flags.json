@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional runtime flag overrides (point FEATURE_FLAGS_FILE at this file). Re-read on change - no restart. A value is true/false, or {\"enabled\": true, \"rollout_percent\": 25} for a sticky gradual rollout. Remove a key to fall back to its env var / default.",
+  "chat": true
+}

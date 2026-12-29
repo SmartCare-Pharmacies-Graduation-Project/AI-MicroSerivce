@@ -1,0 +1,75 @@
+# Local / single-host stack.
+#
+#   docker compose up --build                       REST + gRPC + Qdrant
+#   docker compose --profile sync up                + the MSSQL -> Qdrant sync scheduler
+#   docker compose --profile observability up       + Prometheus (:9090) and Grafana (:3000)
+#
+# Config comes from ./.env (copy .env.example). Image: build locally, or set
+# SMARTCARE_IMAGE=<dockerhub-user>/smartcare-ai:<tag> to run a published one.
+
+x-app: &app
+  image: ${SMARTCARE_IMAGE:-smartcare-ai:local}
+  build:
+    context: .
+    args:
+      APP_VERSION: ${APP_VERSION:-local}
+      GIT_SHA: ${GIT_SHA:-local}
+  env_file: .env
+  environment: &app-env
+    VECTOR_DB_TYPE: qdrant
+    QDRANT_URL: http://qdrant:6333
+    FEATURE_FLAGS_FILE: /etc/smartcare/feature-flags.json
+    # The web replicas must not run the sync: that is the `scheduler` service's job.
+    SYNC_SCHEDULER_ENABLED: "false"
+  volumes:
+    - ./deploy/feature-flags.json:/etc/smartcare/feature-flags.json:ro
+  restart: unless-stopped
+  depends_on:
+    qdrant:
+      condition: service_started
+
+services:
+  rest:
+    <<: *app
+    environment:
+      <<: *app-env
+      SERVICE_MODE: rest
+    ports: ["5000:5000"]
+
+  grpc:
+    <<: *app
+    environment:
+      <<: *app-env
+      SERVICE_MODE: grpc
+    ports: ["50051:50051", "9100:9100"]
+
+  scheduler:
+    <<: *app
+    profiles: ["sync"]
+    environment:
+      <<: *app-env
+      SERVICE_MODE: scheduler
+      SYNC_SCHEDULER_ENABLED: "true"
+
+  qdrant:
+    image: ${QDRANT_IMAGE:-qdrant/qdrant:latest}   # pin a version in production
+    ports: ["6333:6333"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:latest
+    profiles: ["observability"]
+    volumes:
+      - ./deploy/prometheus:/etc/prometheus:ro
+    ports: ["9090:9090"]
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    profiles: ["observability"]
+    ports: ["3000:3000"]
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
